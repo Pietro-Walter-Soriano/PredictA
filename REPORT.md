@@ -1,6 +1,6 @@
 # PredictA — Serie A
 
-Aggiornato: 2026-11-29 03:43 UTC · dashboard completa: https://pietro-walter-soriano.github.io/PredictA/ (oppure *Actions → ultimo run → Artifacts*).
+Aggiornato: 2026-11-29 12:46 UTC · dashboard completa: https://pietro-walter-soriano.github.io/PredictA/ (oppure *Actions → ultimo run → Artifacts*).
 
 ## Voto complessivo: **73/100** su 124 partite
 
@@ -34,12 +34,12 @@ Favorito indovinato 61% · log-loss 1X2 0.878 (storico 1.052, bookmaker 0.881) �
 
 | Data (UTC) | Partita | 1 | X | 2 | Gol attesi | Over 2.5 | Gol entrambe | Più probabile | Formazioni |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-11-29 11:30 | Udinese – Fiorentina | 32% | 28% | 40% | 1.51–1.69 | 63% | 67% | 1-1 (12%) | probabili |
+| 2026-11-29 11:30 | Udinese – Fiorentina | 32% | 28% | 40% | 1.49–1.70 | 63% | 66% | 1-1 (12%) | ufficiali |
 | 2026-11-29 14:00 | Sassuolo – Napoli | 14% | 22% | 63% | 0.99–2.27 | 64% | 59% | 1-1 (10%) | probabili |
 | 2026-11-29 17:00 | Roma – Monza | 84% | 11% | 5% | 3.67–0.92 | 84% | 60% | 3-0 (8%) | probabili |
 | 2026-11-29 19:45 | Como – Juventus | 43% | 30% | 28% | 1.50–1.16 | 51% | 57% | 1-1 (14%) | probabili |
 | 2026-11-30 17:30 | Lecce – Atalanta | 24% | 27% | 49% | 1.21–1.81 | 59% | 62% | 1-1 (12%) | probabili |
-| 2026-11-30 19:45 | Cagliari – Milan | 22% | 27% | 51% | 1.11–1.80 | 57% | 59% | 1-1 (12%) | probabili |
+| 2026-11-30 19:45 | Cagliari – Milan | 22% | 27% | 51% | 1.09–1.77 | 56% | 58% | 1-1 (13%) | probabili |
 
 ---
 Strumento di analisi statistica, non un consiglio di scommessa.
