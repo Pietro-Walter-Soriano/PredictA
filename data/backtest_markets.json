@@ -7,18 +7,18 @@
   "2025-2026",
   "2026-2027"
  ],
- "n_matches": 2025,
+ "n_matches": 2029,
  "markets": [
   {
    "market": "Over 0.5",
-   "n": 2025,
+   "n": 2029,
    "rate": 0.931,
    "model_p": 0.931,
-   "logloss_model": 0.2485,
-   "logloss_freq": 0.2511,
-   "brier_skill": 0.006,
-   "diff": -0.0026,
-   "z": -1.01,
+   "logloss_model": 0.2496,
+   "logloss_freq": 0.2521,
+   "brier_skill": 0.0057,
+   "diff": -0.0024,
+   "z": -0.93,
    "hit": 0.931,
    "hit_freq": 0.931,
    "by_season": {
@@ -48,24 +48,24 @@
      "brier_skill": 0.0162
     },
     "2026-2027": {
-     "n": 124,
-     "diff": -0.0074,
-     "brier_skill": 0.0237
+     "n": 128,
+     "diff": -0.0041,
+     "brier_skill": 0.0083
     }
    }
   },
   {
    "market": "Over 1.5",
-   "n": 2025,
-   "rate": 0.751,
-   "model_p": 0.755,
-   "logloss_model": 0.5602,
-   "logloss_freq": 0.5652,
-   "brier_skill": 0.0095,
-   "diff": -0.0051,
-   "z": -1.27,
-   "hit": 0.751,
-   "hit_freq": 0.751,
+   "n": 2029,
+   "rate": 0.75,
+   "model_p": 0.756,
+   "logloss_model": 0.561,
+   "logloss_freq": 0.5658,
+   "brier_skill": 0.009,
+   "diff": -0.0048,
+   "z": -1.21,
+   "hit": 0.75,
+   "hit_freq": 0.75,
    "by_season": {
     "2021-2022": {
      "n": 380,
@@ -93,23 +93,23 @@
      "brier_skill": 0.0081
     },
     "2026-2027": {
-     "n": 124,
-     "diff": -0.0175,
-     "brier_skill": 0.0446
+     "n": 128,
+     "diff": -0.0131,
+     "brier_skill": 0.0316
     }
    }
   },
   {
    "market": "Over 2.5",
-   "n": 2025,
+   "n": 2029,
    "rate": 0.496,
    "model_p": 0.497,
    "logloss_model": 0.6876,
    "logloss_freq": 0.6952,
-   "brier_skill": 0.0156,
+   "brier_skill": 0.0155,
    "diff": -0.0077,
    "z": -1.67,
-   "hit": 0.554,
+   "hit": 0.553,
    "hit_freq": 0.496,
    "by_season": {
     "2021-2022": {
@@ -138,30 +138,30 @@
      "brier_skill": -0.0276
     },
     "2026-2027": {
-     "n": 124,
-     "diff": -0.018,
-     "brier_skill": 0.0353
+     "n": 128,
+     "diff": -0.0173,
+     "brier_skill": 0.0332
     }
    },
    "bookmaker": {
-    "n": 2021,
-    "logloss_model": 0.6876,
-    "logloss_book": 0.6814,
-    "diff_vs_book": 0.0062,
-    "z_vs_book": 2.18
+    "n": 2028,
+    "logloss_model": 0.6874,
+    "logloss_book": 0.681,
+    "diff_vs_book": 0.0064,
+    "z_vs_book": 2.25
    }
   },
   {
    "market": "Over 3.5",
-   "n": 2025,
+   "n": 2029,
    "rate": 0.267,
-   "model_p": 0.291,
-   "logloss_model": 0.5729,
+   "model_p": 0.292,
+   "logloss_model": 0.5726,
    "logloss_freq": 0.5838,
-   "brier_skill": 0.0214,
-   "diff": -0.011,
-   "z": -2.57,
-   "hit": 0.727,
+   "brier_skill": 0.022,
+   "diff": -0.0112,
+   "z": -2.62,
+   "hit": 0.728,
    "hit_freq": 0.733,
    "by_season": {
     "2021-2022": {
@@ -190,22 +190,22 @@
      "brier_skill": 0.0006
     },
     "2026-2027": {
-     "n": 124,
-     "diff": -0.0341,
-     "brier_skill": 0.0645
+     "n": 128,
+     "diff": -0.037,
+     "brier_skill": 0.0715
     }
    }
   },
   {
    "market": "Over 4.5",
-   "n": 2025,
+   "n": 2029,
    "rate": 0.122,
    "model_p": 0.135,
-   "logloss_model": 0.367,
-   "logloss_freq": 0.375,
-   "brier_skill": 0.0166,
-   "diff": -0.008,
-   "z": -2.05,
+   "logloss_model": 0.3668,
+   "logloss_freq": 0.3745,
+   "brier_skill": 0.0156,
+   "diff": -0.0077,
+   "z": -1.97,
    "hit": 0.879,
    "hit_freq": 0.878,
    "by_season": {
@@ -235,24 +235,24 @@
      "brier_skill": 0.0067
     },
     "2026-2027": {
-     "n": 124,
-     "diff": -0.0312,
-     "brier_skill": 0.0524
+     "n": 128,
+     "diff": -0.0259,
+     "brier_skill": 0.0418
     }
    }
   },
   {
    "market": "Gol entrambe",
-   "n": 2025,
-   "rate": 0.517,
+   "n": 2029,
+   "rate": 0.516,
    "model_p": 0.507,
-   "logloss_model": 0.6925,
-   "logloss_freq": 0.6952,
-   "brier_skill": 0.0054,
-   "diff": -0.0026,
-   "z": -0.66,
-   "hit": 0.535,
-   "hit_freq": 0.517,
+   "logloss_model": 0.6929,
+   "logloss_freq": 0.6953,
+   "brier_skill": 0.0049,
+   "diff": -0.0024,
+   "z": -0.59,
+   "hit": 0.534,
+   "hit_freq": 0.516,
    "by_season": {
     "2021-2022": {
      "n": 380,
@@ -280,24 +280,24 @@
      "brier_skill": 0.0068
     },
     "2026-2027": {
-     "n": 124,
-     "diff": -0.0121,
-     "brier_skill": 0.0245
+     "n": 128,
+     "diff": -0.0078,
+     "brier_skill": 0.0159
     }
    }
   },
   {
    "market": "Porta inviolata casa",
-   "n": 2025,
-   "rate": 0.304,
+   "n": 2029,
+   "rate": 0.306,
    "model_p": 0.313,
-   "logloss_model": 0.579,
-   "logloss_freq": 0.6161,
-   "brier_skill": 0.0716,
-   "diff": -0.0371,
-   "z": -5.67,
-   "hit": 0.7,
-   "hit_freq": 0.696,
+   "logloss_model": 0.5809,
+   "logloss_freq": 0.6173,
+   "brier_skill": 0.0705,
+   "diff": -0.0364,
+   "z": -5.55,
+   "hit": 0.699,
+   "hit_freq": 0.694,
    "by_season": {
     "2021-2022": {
      "n": 380,
@@ -325,22 +325,22 @@
      "brier_skill": 0.0492
     },
     "2026-2027": {
-     "n": 124,
-     "diff": -0.0443,
-     "brier_skill": 0.092
+     "n": 128,
+     "diff": -0.0334,
+     "brier_skill": 0.0726
     }
    }
   },
   {
    "market": "Porta inviolata ospite",
-   "n": 2025,
+   "n": 2029,
    "rate": 0.248,
    "model_p": 0.249,
-   "logloss_model": 0.5192,
+   "logloss_model": 0.5189,
    "logloss_freq": 0.5613,
-   "brier_skill": 0.0841,
-   "diff": -0.0421,
-   "z": -6.36,
+   "brier_skill": 0.0846,
+   "diff": -0.0424,
+   "z": -6.41,
    "hit": 0.751,
    "hit_freq": 0.752,
    "by_season": {
@@ -370,22 +370,22 @@
      "brier_skill": 0.0967
     },
     "2026-2027": {
-     "n": 124,
-     "diff": -0.0492,
-     "brier_skill": 0.0901
+     "n": 128,
+     "diff": -0.0533,
+     "brier_skill": 0.0993
     }
    }
   },
   {
    "market": "Angoli over 7.5",
-   "n": 2025,
+   "n": 2029,
    "rate": 0.685,
    "model_p": 0.672,
-   "logloss_model": 0.6153,
-   "logloss_freq": 0.6237,
-   "brier_skill": 0.0163,
-   "diff": -0.0084,
-   "z": -2.79,
+   "logloss_model": 0.6159,
+   "logloss_freq": 0.624,
+   "brier_skill": 0.0158,
+   "diff": -0.0081,
+   "z": -2.7,
    "hit": 0.685,
    "hit_freq": 0.685,
    "by_season": {
@@ -415,22 +415,22 @@
      "brier_skill": 0.0246
     },
     "2026-2027": {
-     "n": 124,
-     "diff": 0.0017,
-     "brier_skill": -0.0043
+     "n": 128,
+     "diff": 0.006,
+     "brier_skill": -0.0122
     }
    }
   },
   {
    "market": "Angoli over 8.5",
-   "n": 2025,
+   "n": 2029,
    "rate": 0.581,
    "model_p": 0.563,
-   "logloss_model": 0.6718,
-   "logloss_freq": 0.6809,
-   "brier_skill": 0.0178,
-   "diff": -0.0091,
-   "z": -2.77,
+   "logloss_model": 0.6721,
+   "logloss_freq": 0.681,
+   "brier_skill": 0.0173,
+   "diff": -0.0088,
+   "z": -2.7,
    "hit": 0.577,
    "hit_freq": 0.581,
    "by_season": {
@@ -460,23 +460,23 @@
      "brier_skill": 0.0355
     },
     "2026-2027": {
-     "n": 124,
-     "diff": 0.0001,
-     "brier_skill": -0.0011
+     "n": 128,
+     "diff": 0.0038,
+     "brier_skill": -0.0082
     }
    }
   },
   {
    "market": "Angoli over 9.5",
-   "n": 2025,
+   "n": 2029,
    "rate": 0.464,
    "model_p": 0.455,
-   "logloss_model": 0.6815,
+   "logloss_model": 0.6817,
    "logloss_freq": 0.6917,
-   "brier_skill": 0.0203,
-   "diff": -0.0102,
-   "z": -3.3,
-   "hit": 0.574,
+   "brier_skill": 0.0198,
+   "diff": -0.01,
+   "z": -3.23,
+   "hit": 0.573,
    "hit_freq": 0.527,
    "by_season": {
     "2021-2022": {
@@ -505,23 +505,23 @@
      "brier_skill": 0.0409
     },
     "2026-2027": {
-     "n": 124,
-     "diff": -0.008,
-     "brier_skill": 0.016
+     "n": 128,
+     "diff": -0.0045,
+     "brier_skill": 0.0092
     }
    }
   },
   {
    "market": "Angoli over 10.5",
-   "n": 2025,
+   "n": 2029,
    "rate": 0.348,
    "model_p": 0.354,
-   "logloss_model": 0.64,
-   "logloss_freq": 0.6471,
-   "brier_skill": 0.0142,
-   "diff": -0.007,
-   "z": -2.6,
-   "hit": 0.652,
+   "logloss_model": 0.6404,
+   "logloss_freq": 0.6472,
+   "brier_skill": 0.0139,
+   "diff": -0.0069,
+   "z": -2.54,
+   "hit": 0.651,
    "hit_freq": 0.652,
    "by_season": {
     "2021-2022": {
@@ -550,24 +550,24 @@
      "brier_skill": 0.0279
     },
     "2026-2027": {
-     "n": 124,
-     "diff": -0.0151,
-     "brier_skill": 0.0294
+     "n": 128,
+     "diff": -0.0122,
+     "brier_skill": 0.0236
     }
    }
   },
   {
    "market": "Angoli over 11.5",
-   "n": 2025,
-   "rate": 0.24,
+   "n": 2029,
+   "rate": 0.241,
    "model_p": 0.267,
-   "logloss_model": 0.5468,
+   "logloss_model": 0.547,
    "logloss_freq": 0.5531,
-   "brier_skill": 0.0122,
-   "diff": -0.0063,
-   "z": -2.45,
+   "brier_skill": 0.0117,
+   "diff": -0.0061,
+   "z": -2.37,
    "hit": 0.758,
-   "hit_freq": 0.76,
+   "hit_freq": 0.759,
    "by_season": {
     "2021-2022": {
      "n": 380,
@@ -595,29 +595,29 @@
      "brier_skill": 0.0276
     },
     "2026-2027": {
-     "n": 124,
-     "diff": -0.0111,
-     "brier_skill": 0.0205
+     "n": 128,
+     "diff": -0.0077,
+     "brier_skill": 0.0142
     }
    }
   },
   {
    "market": "Gialli over 2.5",
-   "n": 2025,
+   "n": 2029,
    "rate": 0.779,
    "model_p": 0.755,
-   "logloss_model": 0.4942,
-   "logloss_freq": 0.5291,
-   "brier_skill": 0.0768,
-   "diff": -0.035,
-   "z": -6.06,
-   "hit": 0.783,
+   "logloss_model": 0.4944,
+   "logloss_freq": 0.5292,
+   "brier_skill": 0.0763,
+   "diff": -0.0348,
+   "z": -6.03,
+   "hit": 0.782,
    "hit_freq": 0.779,
    "by_season": {
     "2021-2022": {
      "n": 380,
      "diff": 0.0002,
-     "brier_skill": -0.0041
+     "brier_skill": -0.004
     },
     "2022-2023": {
      "n": 381,
@@ -640,24 +640,24 @@
      "brier_skill": 0.0724
     },
     "2026-2027": {
-     "n": 124,
-     "diff": -0.1145,
-     "brier_skill": 0.181
+     "n": 128,
+     "diff": -0.109,
+     "brier_skill": 0.1732
     }
    }
   },
   {
    "market": "Gialli over 3.5",
-   "n": 2025,
-   "rate": 0.582,
+   "n": 2029,
+   "rate": 0.581,
    "model_p": 0.566,
-   "logloss_model": 0.6348,
-   "logloss_freq": 0.681,
-   "brier_skill": 0.0911,
-   "diff": -0.0462,
-   "z": -8.28,
+   "logloss_model": 0.6345,
+   "logloss_freq": 0.6814,
+   "brier_skill": 0.0923,
+   "diff": -0.0469,
+   "z": -8.4,
    "hit": 0.663,
-   "hit_freq": 0.582,
+   "hit_freq": 0.581,
    "by_season": {
     "2021-2022": {
      "n": 380,
@@ -685,23 +685,23 @@
      "brier_skill": 0.1326
     },
     "2026-2027": {
-     "n": 124,
-     "diff": -0.1367,
-     "brier_skill": 0.2355
+     "n": 128,
+     "diff": -0.1445,
+     "brier_skill": 0.2473
     }
    }
   },
   {
    "market": "Gialli over 4.5",
-   "n": 2025,
+   "n": 2029,
    "rate": 0.375,
    "model_p": 0.378,
-   "logloss_model": 0.6193,
-   "logloss_freq": 0.6624,
-   "brier_skill": 0.0804,
-   "diff": -0.0431,
-   "z": -9.94,
-   "hit": 0.643,
+   "logloss_model": 0.6186,
+   "logloss_freq": 0.662,
+   "brier_skill": 0.0811,
+   "diff": -0.0434,
+   "z": -10.03,
+   "hit": 0.644,
    "hit_freq": 0.625,
    "by_season": {
     "2021-2022": {
@@ -730,24 +730,24 @@
      "brier_skill": 0.151
     },
     "2026-2027": {
-     "n": 124,
-     "diff": -0.1077,
-     "brier_skill": 0.2151
+     "n": 128,
+     "diff": -0.1115,
+     "brier_skill": 0.2244
     }
    }
   },
   {
    "market": "Gialli over 5.5",
-   "n": 2025,
-   "rate": 0.208,
-   "model_p": 0.227,
-   "logloss_model": 0.4835,
-   "logloss_freq": 0.5122,
-   "brier_skill": 0.0528,
-   "diff": -0.0287,
-   "z": -8.26,
+   "n": 2029,
+   "rate": 0.207,
+   "model_p": 0.226,
+   "logloss_model": 0.4827,
+   "logloss_freq": 0.5116,
+   "brier_skill": 0.0531,
+   "diff": -0.0289,
+   "z": -8.33,
    "hit": 0.792,
-   "hit_freq": 0.792,
+   "hit_freq": 0.793,
    "by_season": {
     "2021-2022": {
      "n": 380,
@@ -775,22 +775,22 @@
      "brier_skill": 0.1065
     },
     "2026-2027": {
-     "n": 124,
-     "diff": -0.0759,
-     "brier_skill": 0.1754
+     "n": 128,
+     "diff": -0.0774,
+     "brier_skill": 0.1819
     }
    }
   },
   {
    "market": "Gialli over 6.5",
-   "n": 2025,
+   "n": 2029,
    "rate": 0.103,
    "model_p": 0.122,
-   "logloss_model": 0.3173,
-   "logloss_freq": 0.3326,
-   "brier_skill": 0.0265,
-   "diff": -0.0153,
-   "z": -4.98,
+   "logloss_model": 0.3167,
+   "logloss_freq": 0.3321,
+   "brier_skill": 0.0267,
+   "diff": -0.0154,
+   "z": -5.02,
    "hit": 0.897,
    "hit_freq": 0.897,
    "by_season": {
@@ -820,24 +820,24 @@
      "brier_skill": 0.078
     },
     "2026-2027": {
-     "n": 124,
-     "diff": -0.0409,
-     "brier_skill": 0.1791
+     "n": 128,
+     "diff": -0.0415,
+     "brier_skill": 0.1843
     }
    }
   },
   {
    "market": "Tiri in porta over 6.5",
-   "n": 2025,
-   "rate": 0.718,
+   "n": 2029,
+   "rate": 0.719,
    "model_p": 0.714,
-   "logloss_model": 0.5873,
-   "logloss_freq": 0.5957,
-   "brier_skill": 0.0172,
-   "diff": -0.0084,
-   "z": -2.22,
+   "logloss_model": 0.5865,
+   "logloss_freq": 0.5952,
+   "brier_skill": 0.0176,
+   "diff": -0.0087,
+   "z": -2.29,
    "hit": 0.718,
-   "hit_freq": 0.718,
+   "hit_freq": 0.719,
    "by_season": {
     "2021-2022": {
      "n": 380,
@@ -865,23 +865,23 @@
      "brier_skill": 0.002
     },
     "2026-2027": {
-     "n": 124,
-     "diff": -0.0069,
-     "brier_skill": 0.0227
+     "n": 128,
+     "diff": -0.0111,
+     "brier_skill": 0.0319
     }
    }
   },
   {
    "market": "Tiri in porta over 7.5",
-   "n": 2025,
+   "n": 2029,
    "rate": 0.596,
    "model_p": 0.588,
-   "logloss_model": 0.6649,
-   "logloss_freq": 0.6757,
-   "brier_skill": 0.0213,
-   "diff": -0.0108,
-   "z": -2.7,
-   "hit": 0.6,
+   "logloss_model": 0.6647,
+   "logloss_freq": 0.6755,
+   "brier_skill": 0.0214,
+   "diff": -0.0109,
+   "z": -2.71,
+   "hit": 0.601,
    "hit_freq": 0.596,
    "by_season": {
     "2021-2022": {
@@ -910,22 +910,22 @@
      "brier_skill": 0.0048
     },
     "2026-2027": {
-     "n": 124,
-     "diff": -0.0042,
-     "brier_skill": 0.014
+     "n": 128,
+     "diff": -0.0056,
+     "brier_skill": 0.0158
     }
    }
   },
   {
    "market": "Tiri in porta over 8.5",
-   "n": 2025,
+   "n": 2029,
    "rate": 0.467,
    "model_p": 0.459,
-   "logloss_model": 0.6786,
-   "logloss_freq": 0.6919,
-   "brier_skill": 0.0264,
-   "diff": -0.0133,
-   "z": -3.25,
+   "logloss_model": 0.6784,
+   "logloss_freq": 0.692,
+   "brier_skill": 0.0268,
+   "diff": -0.0136,
+   "z": -3.3,
    "hit": 0.571,
    "hit_freq": 0.527,
    "by_season": {
@@ -955,23 +955,23 @@
      "brier_skill": 0.0002
     },
     "2026-2027": {
-     "n": 124,
-     "diff": -0.0217,
-     "brier_skill": 0.0448
+     "n": 128,
+     "diff": -0.0248,
+     "brier_skill": 0.0501
     }
    }
   },
   {
    "market": "Tiri in porta over 9.5",
-   "n": 2025,
+   "n": 2029,
    "rate": 0.337,
    "model_p": 0.34,
-   "logloss_model": 0.628,
-   "logloss_freq": 0.6399,
-   "brier_skill": 0.024,
-   "diff": -0.0119,
-   "z": -2.95,
-   "hit": 0.668,
+   "logloss_model": 0.6279,
+   "logloss_freq": 0.6398,
+   "brier_skill": 0.0241,
+   "diff": -0.012,
+   "z": -2.96,
+   "hit": 0.669,
    "hit_freq": 0.663,
    "by_season": {
     "2021-2022": {
@@ -1000,22 +1000,22 @@
      "brier_skill": -0.0012
     },
     "2026-2027": {
-     "n": 124,
-     "diff": -0.0269,
-     "brier_skill": 0.0477
+     "n": 128,
+     "diff": -0.0276,
+     "brier_skill": 0.0492
     }
    }
   },
   {
    "market": "Tiri in porta over 10.5",
-   "n": 2025,
+   "n": 2029,
    "rate": 0.236,
-   "model_p": 0.238,
-   "logloss_model": 0.5361,
+   "model_p": 0.239,
+   "logloss_model": 0.5359,
    "logloss_freq": 0.5464,
-   "brier_skill": 0.0216,
-   "diff": -0.0103,
-   "z": -2.6,
+   "brier_skill": 0.0223,
+   "diff": -0.0105,
+   "z": -2.64,
    "hit": 0.762,
    "hit_freq": 0.764,
    "by_season": {
@@ -1045,22 +1045,22 @@
      "brier_skill": 0.0173
     },
     "2026-2027": {
-     "n": 124,
-     "diff": -0.0493,
-     "brier_skill": 0.0715
+     "n": 128,
+     "diff": -0.0519,
+     "brier_skill": 0.077
     }
    }
   },
   {
    "market": "Tiri over 20.5",
-   "n": 2025,
+   "n": 2029,
    "rate": 0.793,
    "model_p": 0.754,
-   "logloss_model": 0.4998,
-   "logloss_freq": 0.511,
-   "brier_skill": 0.022,
-   "diff": -0.0112,
-   "z": -2.58,
+   "logloss_model": 0.499,
+   "logloss_freq": 0.5105,
+   "brier_skill": 0.0223,
+   "diff": -0.0114,
+   "z": -2.63,
    "hit": 0.793,
    "hit_freq": 0.793,
    "by_season": {
@@ -1090,19 +1090,19 @@
      "brier_skill": -0.0108
     },
     "2026-2027": {
-     "n": 124,
-     "diff": -0.0067,
-     "brier_skill": 0.0029
+     "n": 128,
+     "diff": -0.0102,
+     "brier_skill": 0.0116
     }
    }
   },
   {
    "market": "Tiri over 22.5",
-   "n": 2025,
+   "n": 2029,
    "rate": 0.675,
-   "model_p": 0.641,
-   "logloss_model": 0.6163,
-   "logloss_freq": 0.6322,
+   "model_p": 0.642,
+   "logloss_model": 0.6162,
+   "logloss_freq": 0.632,
    "brier_skill": 0.0316,
    "diff": -0.0158,
    "z": -3.77,
@@ -1135,23 +1135,23 @@
      "brier_skill": 0.0039
     },
     "2026-2027": {
-     "n": 124,
-     "diff": -0.0258,
-     "brier_skill": 0.0551
+     "n": 128,
+     "diff": -0.0257,
+     "brier_skill": 0.0543
     }
    }
   },
   {
    "market": "Tiri over 24.5",
-   "n": 2025,
+   "n": 2029,
    "rate": 0.541,
    "model_p": 0.521,
    "logloss_model": 0.6709,
    "logloss_freq": 0.6905,
    "brier_skill": 0.0385,
    "diff": -0.0196,
-   "z": -4.65,
-   "hit": 0.596,
+   "z": -4.64,
+   "hit": 0.595,
    "hit_freq": 0.541,
    "by_season": {
     "2021-2022": {
@@ -1180,22 +1180,22 @@
      "brier_skill": 0.0251
     },
     "2026-2027": {
-     "n": 124,
-     "diff": -0.0756,
-     "brier_skill": 0.1485
+     "n": 128,
+     "diff": -0.0738,
+     "brier_skill": 0.1441
     }
    }
   },
   {
    "market": "Tiri over 26.5",
-   "n": 2025,
+   "n": 2029,
    "rate": 0.395,
-   "model_p": 0.402,
-   "logloss_model": 0.6483,
-   "logloss_freq": 0.6715,
-   "brier_skill": 0.0459,
-   "diff": -0.0232,
-   "z": -5.58,
+   "model_p": 0.403,
+   "logloss_model": 0.6482,
+   "logloss_freq": 0.6716,
+   "brier_skill": 0.0463,
+   "diff": -0.0234,
+   "z": -5.6,
    "hit": 0.62,
    "hit_freq": 0.605,
    "by_season": {
@@ -1225,23 +1225,23 @@
      "brier_skill": 0.0419
     },
     "2026-2027": {
-     "n": 124,
-     "diff": -0.0698,
-     "brier_skill": 0.1184
+     "n": 128,
+     "diff": -0.0715,
+     "brier_skill": 0.1214
     }
    }
   },
   {
    "market": "Tiri over 28.5",
-   "n": 2025,
+   "n": 2029,
    "rate": 0.279,
-   "model_p": 0.296,
+   "model_p": 0.297,
    "logloss_model": 0.5752,
-   "logloss_freq": 0.592,
-   "brier_skill": 0.0331,
-   "diff": -0.0169,
-   "z": -4.09,
-   "hit": 0.719,
+   "logloss_freq": 0.5925,
+   "brier_skill": 0.0341,
+   "diff": -0.0173,
+   "z": -4.17,
+   "hit": 0.72,
    "hit_freq": 0.721,
    "by_season": {
     "2021-2022": {
@@ -1270,34 +1270,34 @@
      "brier_skill": 0.0329
     },
     "2026-2027": {
-     "n": 124,
-     "diff": -0.0695,
-     "brier_skill": 0.1025
+     "n": 128,
+     "diff": -0.0747,
+     "brier_skill": 0.111
     }
    }
   },
   {
    "market": "Falli over 20.5",
-   "n": 2025,
-   "rate": 0.785,
+   "n": 2029,
+   "rate": 0.784,
    "model_p": 0.796,
-   "logloss_model": 0.4652,
-   "logloss_freq": 0.5276,
-   "brier_skill": 0.1228,
-   "diff": -0.0624,
-   "z": -8.57,
+   "logloss_model": 0.4653,
+   "logloss_freq": 0.529,
+   "brier_skill": 0.1259,
+   "diff": -0.0638,
+   "z": -8.72,
    "hit": 0.791,
-   "hit_freq": 0.785,
+   "hit_freq": 0.784,
    "by_season": {
     "2021-2022": {
      "n": 380,
      "diff": -0.0351,
-     "brier_skill": 0.0711
+     "brier_skill": 0.071
     },
     "2022-2023": {
      "n": 381,
      "diff": -0.0358,
-     "brier_skill": 0.0669
+     "brier_skill": 0.067
     },
     "2023-2024": {
      "n": 380,
@@ -1315,22 +1315,22 @@
      "brier_skill": 0.1582
     },
     "2026-2027": {
-     "n": 124,
-     "diff": -0.1932,
-     "brier_skill": 0.2599
+     "n": 128,
+     "diff": -0.2111,
+     "brier_skill": 0.2803
     }
    }
   },
   {
    "market": "Falli over 22.5",
-   "n": 2025,
+   "n": 2029,
    "rate": 0.654,
-   "model_p": 0.672,
-   "logloss_model": 0.5881,
-   "logloss_freq": 0.6541,
-   "brier_skill": 0.1249,
-   "diff": -0.066,
-   "z": -8.76,
+   "model_p": 0.671,
+   "logloss_model": 0.5877,
+   "logloss_freq": 0.6546,
+   "brier_skill": 0.1269,
+   "diff": -0.067,
+   "z": -8.88,
    "hit": 0.691,
    "hit_freq": 0.654,
    "by_season": {
@@ -1342,7 +1342,7 @@
     "2022-2023": {
      "n": 381,
      "diff": -0.0372,
-     "brier_skill": 0.0666
+     "brier_skill": 0.0667
     },
     "2023-2024": {
      "n": 380,
@@ -1360,24 +1360,24 @@
      "brier_skill": 0.1098
     },
     "2026-2027": {
-     "n": 124,
-     "diff": -0.2143,
-     "brier_skill": 0.3191
+     "n": 128,
+     "diff": -0.2259,
+     "brier_skill": 0.3346
     }
    }
   },
   {
    "market": "Falli over 24.5",
-   "n": 2025,
-   "rate": 0.513,
-   "model_p": 0.529,
-   "logloss_model": 0.6267,
-   "logloss_freq": 0.7047,
-   "brier_skill": 0.1442,
-   "diff": -0.078,
-   "z": -10.19,
-   "hit": 0.647,
-   "hit_freq": 0.513,
+   "n": 2029,
+   "rate": 0.512,
+   "model_p": 0.528,
+   "logloss_model": 0.6261,
+   "logloss_freq": 0.7049,
+   "brier_skill": 0.1455,
+   "diff": -0.0787,
+   "z": -10.3,
+   "hit": 0.648,
+   "hit_freq": 0.512,
    "by_season": {
     "2021-2022": {
      "n": 380,
@@ -1405,24 +1405,24 @@
      "brier_skill": 0.1492
     },
     "2026-2027": {
-     "n": 124,
-     "diff": -0.2198,
-     "brier_skill": 0.3642
+     "n": 128,
+     "diff": -0.2276,
+     "brier_skill": 0.3754
     }
    }
   },
   {
    "market": "Falli over 26.5",
-   "n": 2025,
-   "rate": 0.394,
+   "n": 2029,
+   "rate": 0.393,
    "model_p": 0.387,
-   "logloss_model": 0.6043,
-   "logloss_freq": 0.6819,
-   "brier_skill": 0.1441,
-   "diff": -0.0776,
-   "z": -10.23,
+   "logloss_model": 0.6035,
+   "logloss_freq": 0.6817,
+   "brier_skill": 0.145,
+   "diff": -0.0782,
+   "z": -10.32,
    "hit": 0.658,
-   "hit_freq": 0.576,
+   "hit_freq": 0.577,
    "by_season": {
     "2021-2022": {
      "n": 380,
@@ -1441,7 +1441,7 @@
     },
     "2024-2025": {
      "n": 380,
-     "diff": -0.0688,
+     "diff": -0.0689,
      "brier_skill": 0.1331
     },
     "2025-2026": {
@@ -1450,22 +1450,22 @@
      "brier_skill": 0.1455
     },
     "2026-2027": {
-     "n": 124,
-     "diff": -0.1797,
-     "brier_skill": 0.3481
+     "n": 128,
+     "diff": -0.1858,
+     "brier_skill": 0.36
     }
    }
   },
   {
    "market": "Falli over 28.5",
-   "n": 2025,
+   "n": 2029,
    "rate": 0.254,
-   "model_p": 0.263,
-   "logloss_model": 0.5153,
-   "logloss_freq": 0.5769,
-   "brier_skill": 0.1193,
-   "diff": -0.0615,
-   "z": -9.33,
+   "model_p": 0.262,
+   "logloss_model": 0.5145,
+   "logloss_freq": 0.5764,
+   "brier_skill": 0.1198,
+   "diff": -0.0619,
+   "z": -9.4,
    "hit": 0.75,
    "hit_freq": 0.746,
    "by_season": {
@@ -1495,22 +1495,22 @@
      "brier_skill": 0.089
     },
     "2026-2027": {
-     "n": 124,
-     "diff": -0.1366,
-     "brier_skill": 0.3179
+     "n": 128,
+     "diff": -0.1397,
+     "brier_skill": 0.3278
     }
    }
   },
   {
    "market": "Fuorigioco over 2.5",
-   "n": 2025,
+   "n": 2029,
    "rate": 0.599,
    "model_p": 0.596,
-   "logloss_model": 0.6529,
-   "logloss_freq": 0.6765,
-   "brier_skill": 0.0473,
-   "diff": -0.0237,
-   "z": -4.92,
+   "logloss_model": 0.6526,
+   "logloss_freq": 0.6764,
+   "brier_skill": 0.0475,
+   "diff": -0.0238,
+   "z": -4.95,
    "hit": 0.627,
    "hit_freq": 0.599,
    "by_season": {
@@ -1540,24 +1540,24 @@
      "brier_skill": 0.0464
     },
     "2026-2027": {
-     "n": 124,
-     "diff": -0.0402,
-     "brier_skill": 0.0787
+     "n": 128,
+     "diff": -0.0417,
+     "brier_skill": 0.0807
     }
    }
   },
   {
    "market": "Fuorigioco over 3.5",
-   "n": 2025,
-   "rate": 0.41,
+   "n": 2029,
+   "rate": 0.411,
    "model_p": 0.394,
    "logloss_model": 0.6508,
-   "logloss_freq": 0.6804,
-   "brier_skill": 0.0577,
-   "diff": -0.0296,
-   "z": -5.8,
+   "logloss_freq": 0.6806,
+   "brier_skill": 0.0581,
+   "diff": -0.0298,
+   "z": -5.84,
    "hit": 0.616,
-   "hit_freq": 0.586,
+   "hit_freq": 0.585,
    "by_season": {
     "2021-2022": {
      "n": 380,
@@ -1585,22 +1585,22 @@
      "brier_skill": 0.0589
     },
     "2026-2027": {
-     "n": 124,
-     "diff": -0.0453,
-     "brier_skill": 0.0824
+     "n": 128,
+     "diff": -0.0485,
+     "brier_skill": 0.0875
     }
    }
   },
   {
    "market": "Fuorigioco over 4.5",
-   "n": 2025,
+   "n": 2029,
    "rate": 0.26,
    "model_p": 0.235,
-   "logloss_model": 0.5546,
-   "logloss_freq": 0.5753,
-   "brier_skill": 0.0388,
-   "diff": -0.0207,
-   "z": -4.11,
+   "logloss_model": 0.5552,
+   "logloss_freq": 0.5752,
+   "brier_skill": 0.0373,
+   "diff": -0.02,
+   "z": -3.97,
    "hit": 0.737,
    "hit_freq": 0.74,
    "by_season": {
@@ -1630,9 +1630,9 @@
      "brier_skill": 0.0476
     },
     "2026-2027": {
-     "n": 124,
-     "diff": 0.0207,
-     "brier_skill": -0.0216
+     "n": 128,
+     "diff": 0.0298,
+     "brier_skill": -0.037
     }
    }
   }
