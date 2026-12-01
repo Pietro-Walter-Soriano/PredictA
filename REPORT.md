@@ -1,14 +1,14 @@
 # PredictA — Serie A
 
-Aggiornato: 2026-11-30 12:31 UTC · dashboard completa: https://pietro-walter-soriano.github.io/PredictA/ (oppure *Actions → ultimo run → Artifacts*).
+Aggiornato: 2026-12-01 03:01 UTC · dashboard completa: https://pietro-walter-soriano.github.io/PredictA/ (oppure *Actions → ultimo run → Artifacts*).
 
-## Voto complessivo: **72/100** su 128 partite
+## Voto complessivo: **73/100** su 130 partite
 
 | 1X2 vs storico | 1X2 vs bookmaker | Mercati gol | Linee statistiche | Marcatori |
 |---|---|---|---|---|
-| 91 | 51 | 62 | 90 | 68 |
+| 92 | 51 | 62 | 91 | 68 |
 
-Favorito indovinato 61% · log-loss 1X2 0.879 (storico 1.050, bookmaker 0.882) · risultato esatto 12% (top-3 35%) · scommesse di valore 56/129, P&L +1.18 u
+Favorito indovinato 62% · log-loss 1X2 0.876 (storico 1.051, bookmaker 0.878) · risultato esatto 12% (top-3 36%) · scommesse di valore 56/130, P&L +0.18 u
 
 50 = come il riferimento ingenuo, 75 = errore più basso del 10%. Dettagli nel README.
 
@@ -16,7 +16,7 @@ Favorito indovinato 61% · log-loss 1X2 0.879 (storico 1.050, bookmaker 0.882) �
 
 | Giornata | Voto | 1X2 vs storico | 1X2 vs bookmaker | Mercati gol | Linee statistiche | Marcatori | Favorito | Log-loss | Value P&L | Tipo |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-2027 R13 | **78** | 100 | 51 | 53 | 100 | 88 | 62% | 0.790 | -1.14 | live (in corso) |
+| 2026-2027 R13 | **77** | 100 | 46 | 55 | 100 | 85 | 70% | 0.773 | -2.14 | live |
 | 2026-2027 R12 | **90** | 100 | 71 | 93 | 100 | 85 | 60% | 0.721 | +0.01 | live |
 | 2026-2027 R11 | **53** | 87 | 37 | 9 | 76 | 56 | 60% | 0.930 | -1.03 | live |
 | 2026-2027 R10 | **64** | 83 | 40 | 53 | 70 | 74 | 70% | 0.859 | -0.35 | live |
@@ -34,8 +34,7 @@ Favorito indovinato 61% · log-loss 1X2 0.879 (storico 1.050, bookmaker 0.882) �
 
 | Data (UTC) | Partita | 1 | X | 2 | Gol attesi | Over 2.5 | Gol entrambe | Più probabile | Formazioni |
 |---|---|---|---|---|---|---|---|---|---|
-| 2026-11-30 17:30 | Lecce – Atalanta | 24% | 28% | 49% | 1.18–1.77 | 58% | 61% | 1-1 (12%) | probabili |
-| 2026-11-30 19:45 | Cagliari – Milan | 22% | 28% | 51% | 1.07–1.73 | 54% | 57% | 1-1 (13%) | probabili |
+| 2026-12-04 19:45 | Bologna – Roma | 20% | 25% | 55% | 1.16–2.04 | 63% | 63% | 1-1 (11%) | probabili |
 
 ---
 Strumento di analisi statistica, non un consiglio di scommessa.
