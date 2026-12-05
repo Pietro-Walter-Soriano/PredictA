@@ -1,6 +1,6 @@
 # PredictA — Serie A
 
-Aggiornato: 2026-12-04 09:59 UTC · dashboard completa: https://pietro-walter-soriano.github.io/PredictA/ (oppure *Actions → ultimo run → Artifacts*).
+Aggiornato: 2026-12-05 01:31 UTC · dashboard completa: https://pietro-walter-soriano.github.io/PredictA/ (oppure *Actions → ultimo run → Artifacts*).
 
 ## Voto complessivo: **73/100** su 130 partite
 
@@ -29,12 +29,6 @@ Favorito indovinato 62% · log-loss 1X2 0.876 (storico 1.051, bookmaker 0.878) �
 | 2026-2027 R3 | **72** | 91 | 70 | 59 | 69 | 70 | 60% | 0.911 | -0.25 | ricostruita |
 | 2026-2027 R2 | **80** | 100 | 58 | 76 | 94 | 71 | 70% | 0.758 | +1.11 | ricostruita |
 | 2026-2027 R1 | **61** | 95 | 25 | 79 | 57 | 49 | 60% | 0.882 | -1.61 | ricostruita |
-
-## Prossime partite
-
-| Data (UTC) | Partita | 1 | X | 2 | Gol attesi | Over 2.5 | Gol entrambe | Più probabile | Formazioni |
-|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-04 19:45 | Bologna – Roma | 20% | 25% | 55% | 1.16–2.04 | 63% | 63% | 1-1 (11%) | probabili |
 
 ---
 Strumento di analisi statistica, non un consiglio di scommessa.
