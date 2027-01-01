@@ -1,6 +1,6 @@
 # PredictA — Serie A
 
-Aggiornato: 2026-12-31 21:08 UTC · dashboard completa: https://pietro-walter-soriano.github.io/PredictA/ (oppure *Actions → ultimo run → Artifacts*).
+Aggiornato: 2027-01-01 02:00 UTC · dashboard completa: https://pietro-walter-soriano.github.io/PredictA/ (oppure *Actions → ultimo run → Artifacts*).
 
 ## Voto complessivo: **73/100** su 130 partite
 
